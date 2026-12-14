@@ -1,0 +1,47 @@
+/* ========== PSEUDOCLASES ========== */
+.demo-hover:hover { background-color: #ffd166; }
+.demo-active:active { background-color: #ef476f; color: #ffffff; }
+.demo-focus:focus { background-color: #fff3b0; }
+.demo-link:link { color: #0000ff; }
+.demo-visited:visited { color: #800080; }
+.demo-checked:checked + span { color: #d00000; font-weight: bold; }
+.demo-disabled:disabled { background-color: #999999; }
+.demo-enabled:enabled { background-color: #d8f3dc; }
+.demo-required:required { border-color: #ff7b00; }
+.demo-valid:valid { background-color: #b7efc5; }
+.demo-invalid:invalid { background-color: #ffb3b3; }
+.demo-first li:first-child { background-color: #ffd166; }
+.demo-last li:last-child { background-color: #ffd166; }
+.demo-nth li:nth-child(even) { background-color: #ffd166; }
+.demo-not li:not(.excluido) { background-color: #ffd166; }
+.demo-fot p:first-of-type, .demo-lot p:last-of-type { background-color: #ffd166; }
+.demo-not2 p:nth-of-type(2) { background-color: #ffd166; }
+.demo-nlc li:nth-last-child(2) { background-color: #ffd166; }
+.demo-only li:only-child { background-color: #ffd166; }
+.demo-oot span:only-of-type { background-color: #ffd166; }
+.demo-empty:empty { height: 40px; background-color: #ffd166; }
+.demo-readonly:read-only { background-color: #cccccc; }
+.demo-readwrite:read-write { background-color: #d8f3dc; }
+.demo-placeholder:placeholder-shown { border-color: #ff7b00; }
+.demo-optional:optional { background-color: #e0e7ff; }
+.demo-inrange:in-range { background-color: #b7efc5; }
+.demo-outrange:out-of-range { background-color: #ffb3b3; }
+.demo-ind:indeterminate + span { color: #d00000; }
+.demo-default:default + span { font-weight: bold; color: #800080; }
+.demo-within:focus-within { background-color: #ffd166; }
+.demo-fv:focus-visible { background-color: #ef476f; color: #ffffff; }
+.demo-target:target { background-color: #ffd166; }
+.demo-is :is(p, span) { color: #800080; }
+.demo-has:has(input:checked) { background-color: #ffd166; }
+.demo-where :where(p, span) { color: #800080; }
+.demo-anylink:any-link { color: #d00000; }
+.demo-nlot p:nth-last-of-type(1) { background-color: #ffd166; }
+:root { --color-demo: #ffd166; }
+.demo-root { background-color: var(--color-demo); }
+.demo-lang:lang(en) { color: #0000ff; }
+.demo-dir:dir(rtl) { background-color: #ffd166; }
+.demo-uvalid:user-valid { background-color: #b7efc5; }
+.demo-uinvalid:user-invalid { background-color: #ffb3b3; }
+.demo-open:open { background-color: #ffd166; }
+.demo-popopen:popover-open { background-color: #ffd166; }
+.demo-defined:defined { color: #800080; }
